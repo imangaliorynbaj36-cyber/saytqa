@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /primer.html
+Sitemap: https://imangaliorynbaj36-cyber.github.io/saytqa/sitemap.xml
